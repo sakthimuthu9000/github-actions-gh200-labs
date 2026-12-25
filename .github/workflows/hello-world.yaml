@@ -1,0 +1,24 @@
+name: My First Github Actions Workflow
+
+on:
+   push:
+   workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hello-world:
+    name: Execute Hello World
+    runs-on: ubuntu-latest
+
+
+    steps:
+      - name: Display welcome message
+        run: echo "Hello Sakthi! Welcome to Github Actions."
+      - name: Display Operating System
+        run: uname -a
+      - name: Display current directory
+        run: pwd
+      - name: Display workflow completion message
+        run: echo "My first github Actions workflow completed successfully"
